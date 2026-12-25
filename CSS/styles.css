@@ -495,3 +495,318 @@ body:has(main section:nth-of-type(3)) main section:nth-of-type(3) li:hover {
 
 }
 
+
+body:has(table) header {
+    background: linear-gradient(
+        135deg,
+        #29180F,
+        #40271B,
+        #765640
+    );
+
+    text-align: center;
+    padding: 4rem 1.5rem;
+}
+
+body:has(table) header h1 {
+    color: #F8F2E9;
+    font-size: 2.7rem;
+}
+
+body:has(table) header p {
+    color: #C5AD91;
+    max-width: 45rem;
+    margin: 0.5rem auto;
+}
+
+
+body:has(table) main {
+    max-width: 75rem;
+    width: 100%;
+    margin: auto;
+    padding: 3rem 1.5rem;
+}
+
+body:has(table) main section:first-of-type {
+    background-color: #F8F2E9;
+    padding: 2rem;
+    border-radius: 1rem;
+
+    box-shadow: 0 6px 20px rgba(41, 24, 15, 0.1);
+
+    overflow-x: auto;
+}
+
+body:has(table) main section:first-of-type h2 {
+    color: #40271B;
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+}
+
+
+body:has(table) table {
+    width: 100%;
+    min-width: 600px;
+
+    border-collapse: collapse;
+    border: none;
+
+    background-color: #FFFFFF;
+    text-align: left;
+}
+
+body:has(table) thead {
+    background-color: #40271B;
+    color: #F8F2E9;
+}
+
+body:has(table) th {
+    padding: 1rem;
+    font-weight: 600;
+    border: 1px solid #765640;
+}
+
+body:has(table) td {
+    padding: 1rem;
+    border: 1px solid #D8C5AE;
+    color: #493326;
+}
+
+
+body:has(table) tbody tr:nth-child(even) {
+    background-color: #EDE1D1;
+}
+
+body:has(table) tbody tr:nth-child(odd) {
+    background-color: #FFFFFF;
+}
+
+
+body:has(table) tbody tr {
+    transition: background-color 0.3s ease;
+}
+
+body:has(table) tbody tr:hover {
+    background-color: #D8C1A6;
+}
+
+
+body:has(table) main section:nth-of-type(2) {
+    background-color: #3D281D;
+    color: #F8F2E9;
+
+    padding: 2.5rem;
+    border-radius: 1rem;
+
+    box-shadow: 0 6px 20px rgba(41, 24, 15, 0.12);
+}
+
+body:has(table) main section:nth-of-type(2) h2 {
+    color: #C5AD91;
+    font-size: 1.8rem;
+    margin-bottom: 1.2rem;
+}
+
+body:has(table) main section:nth-of-type(2) ul {
+    list-style: none;
+    padding: 0;
+}
+
+body:has(table) main section:nth-of-type(2) li {
+    background-color: #F8F2E9;
+    color: #493326;
+
+    padding: 1rem 1.2rem;
+    margin-bottom: 0.8rem;
+
+    border-left: 5px solid #C5AD91;
+    border-radius: 0.5rem;
+
+    transition: transform 0.3s ease;
+}
+
+body:has(table) main section:nth-of-type(2) li:hover {
+    transform: translateX(5px);
+}
+
+
+body:has(table) footer {
+    background-color: #29180F;
+    color: #F8F2E9;
+
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+
+body:has(table) footer a {
+    color: #C5AD91;
+    text-decoration: none;
+}
+
+body:has(table) footer a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+
+    body:has(table) header h1 {
+        font-size: 3.2rem;
+    }
+
+    body:has(table) main {
+        padding: 4rem 2rem;
+    }
+
+    body:has(table) main section {
+        padding: 3rem;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    body:has(table) header h1 {
+        font-size: 2rem;
+    }
+
+    body:has(table) main {
+        padding: 1.5rem 1rem;
+    }
+
+    body:has(table) main section {
+        padding: 1.2rem;
+    }
+
+    body:has(table) table {
+        font-size: 0.85rem;
+    }
+
+}
+
+
+body:has(main figure) header {
+    background: linear-gradient(135deg, #29180F, #543A2B);
+    color: #F8F2E9;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+body:has(main figure) header h1 {
+    color: #F8F2E9;
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+}
+
+body:has(main figure) header p {
+    color: #EDE1D1;
+}
+body:has(main figure) main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+body:has(main figure) main section {
+    background: #FFFFFF;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(41, 24, 15, 0.12);
+    border-top: 5px solid #765640;
+}
+
+body:has(main figure) main section h2 {
+    color: #3D281D;
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+}
+
+body:has(main figure) figure {
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+body:has(main figure) figure img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 14px;
+    box-shadow: 0 5px 15px rgba(41, 24, 15, 0.2);
+}
+
+body:has(main figure) figcaption {
+    color: #765640;
+    font-size: 0.9rem;
+    margin-top: 12px;
+    font-style: italic;
+}
+
+body:has(main figure) article {
+    background: #F8F2E9;
+    border-left: 5px solid #765640;
+    padding: 22px;
+    margin: 20px 0;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+body:has(main figure) article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(41, 24, 15, 0.15);
+}
+
+body:has(main figure) article h3 {
+    color: #3D281D;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+body:has(main figure) article p {
+    color: #493326;
+    line-height: 1.8;
+}
+
+/* Footer */
+body:has(main figure) footer {
+    background: #29180F;
+    color: #F8F2E9;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+}
+
+@media (min-width: 768px) {
+    body:has(main figure) main section {
+        padding: 40px;
+    }
+
+    body:has(main figure) article {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 600px) {
+    body:has(main figure) main {
+        margin: 20px auto;
+        padding: 0 12px;
+    }
+
+    body:has(main figure) main section {
+        padding: 18px;
+    }
+
+    body:has(main figure) main section h2 {
+        font-size: 1.4rem;
+    }
+
+    body:has(main figure) header h1 {
+        font-size: 1.7rem;
+    }
+}
+
+
+
